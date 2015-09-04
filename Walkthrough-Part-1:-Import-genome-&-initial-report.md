@@ -1,7 +1,5 @@
 # Walkthrough Part 1: Genome import & initial report
 
-This was written 2015/09/03. As of this writing, the core feature of Genevieve is functioning. Numerous improvements to this software are possible.
-
 ## Import genome
 
 **Import genome** by uploading the genome file. Genevieve currently accepts VCF (or gVCF) and Complete Genomics var file formats.
@@ -14,7 +12,7 @@ This was written 2015/09/03. As of this writing, the core feature of Genevieve i
 
 Once uploaded, the genome should start processing. A link will appear on your **Genome Reports** page.
 
-![Import genome file](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_reports.png)
+![Genome reports list](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_reports.png)
 
 ***
 
@@ -22,7 +20,7 @@ Once uploaded, the genome should start processing. A link will appear on your **
 
 When the **genome report is still loading**, initially it looks like this:
 
-![Import genome file](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_report_preload.png)
+![Genome report loading](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_report_preload.png)
 
 ***
 
@@ -32,4 +30,14 @@ Once the report loads, data we've retrieved from GenNotes is now displayed. This
 
 **In the example below, no notes have been added yet.** The remainder of this walkthrough will demonstrate adding notes to the first variant in this example.
 
-![Import genome file](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_report_noeval.png)
+![Genome report loaded, no evaluations](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_report_noeval.png)
+
+***
+
+To add information for a particular variant and add notes, click **View/add/update shared notes**.
+
+![Click view/add/update shared notes](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_genome_report_selectnotes.png)
+
+***
+
+###**[Continue to Part 2: exploring variant information sources →](https://github.com/PersonalGenomesOrg/genevieve/wiki/Walkthrough-Part-2:-Exploring-variant-information-sources)**
