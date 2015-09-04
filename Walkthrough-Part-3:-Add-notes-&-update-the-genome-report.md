@@ -23,10 +23,12 @@ Then we submit the notes, saving them in the central GenNotes database.
 
 ## Updated genome report
 
-If we reload the genome report, it now displays the updated notes for this ClinVar accession.
+If we **reload the genome report**, it now displays the updated notes for this ClinVar accession.
 
 ![Updated report](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_report_eval1.png)
 
-In this manner, we can add notes for all ClinVar accessions. Notes made by all users of the Genevieve app are shared, enabling us to avoid redundant labor and form consensus understanding for a reported effect. 
+In this manner, we can add and update notes for all ClinVar accessions. 
 
-These notes provide important context for understanding ClinVar's records of reported effects regarding variants found within an individual genome.
+Like Wikipedia and Open Street Map, **notes made by all users of the Genevieve app are shared with all other users of the app**. This forms a shared consensus and allows us to avoid redundant labor!
+
+These notes are intended to provide **helpful context for understanding ClinVar's assertions** of variant effects regarding the variants found in an individual's genome.
