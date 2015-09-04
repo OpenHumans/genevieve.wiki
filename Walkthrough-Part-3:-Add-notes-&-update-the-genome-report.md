@@ -9,7 +9,7 @@ The key information we'll be using are the following observations:
 * The condition affects only 1 in 100,000 to 1 in 1,000,000
 * The variant has an allele frequency of 0.3%
 * In Europeans, the frequency is 0.6%.
-* Supposedly homozygous people would be effected. About 1 in 30,000 are homozygous.
+* Supposedly homozygous people would be affected. About 1 in 30,000 are homozygous.
 
 Combining this, we decide that this reported effect should be considered "contradicted". We add this classification and an explanation to our notes:
 
