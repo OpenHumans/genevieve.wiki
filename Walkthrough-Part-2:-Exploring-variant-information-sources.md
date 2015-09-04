@@ -76,3 +76,7 @@ A quick search brings us to this information from Orphanet:
 
 ![Orphanet prevalent information]
 (https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_orphanet_prevalence.png)
+
+***
+
+###**[Continue to Part 3: add notes & update the genome report →](https://github.com/PersonalGenomesOrg/genevieve/wiki/Walkthrough-Part-3:-Add-notes-&-update-the-genome-report)**
