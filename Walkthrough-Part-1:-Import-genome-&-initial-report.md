@@ -4,7 +4,7 @@
 
 **Import genome** by uploading the genome file. Genevieve currently accepts VCF (or gVCF) and Complete Genomics var file formats.
 
-![Import genome file](https://github.com/PersonalGenomesOrg/genevieve/blob/master/docs/images/20150904_genevieve_import_genome.png)
+<img src="https://github.com/PersonalGenomesOrg/genevieve/raw/master/docs/images/20150904_genevieve_import_genome.png" alt="Import genome file" style="border-style:solid;border-color:gray;border-width:5px;">
 
 ***
 
